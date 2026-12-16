@@ -1,0 +1,393 @@
+@import url("bootstrap.css");
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fbf6e0;
+}
+
+.drawer-body {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.navbar {
+    border-radius: 12px;
+    background-color: rgb(255 255 255 / 0);
+}
+
+.nav-link {
+    color: white;
+}
+
+.icons {
+    width: 40px;
+    height: 40px;
+    margin-top: -6px;
+    margin-left: -14px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.heading {
+    background-image:
+            linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+            url("../images/header-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar-toggler {
+    margin-left: auto;
+    position: relative;
+    top: -30px;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar-toggler:hover {
+    background-color: rgb(0 0 0 / 0);
+}
+
+.text-1 {
+    font-weight: lighter;
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.text-2 {
+    margin-left: auto;
+    margin-right: auto;
+    color: rgb(255 255 255 / 0.88);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.image-header-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.register-box {
+    background-color: #f6b32a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 5%;
+    height: auto;
+}
+
+.form-container {
+    display: flex;
+    justify-content: end;
+    margin-right: 100px;
+    margin-top: 100px;
+}
+
+input {
+    margin-bottom: 30px;
+    border-radius: 6px;
+    background-color: rgb(97 97 97 / 0.2);
+    border-color: rgb(97 97 97 / 0);
+    width: 400px;
+    height: 50px;
+    padding-left: 10px;
+    color: white;
+    outline: 1px solid transparent;
+    transition: outline-color 0.5s ease, background-color 0.5s ease;
+    margin-top: 10px;
+}
+
+input:focus {
+    outline: 1px solid #040200;
+}
+
+.form-group {
+    padding-top: 12px;
+}
+
+.form-group > label {
+    display: block;
+    padding: 2px;
+}
+
+.login-btn input[type="submit"] {
+    color: black;
+    border: 1px solid black;
+    background-color: rgb(255 196 0 / 0);
+    width: 400px;
+    margin-top: -60px;
+    border-radius: 100px;
+    font-family: 'Geist', sans-serif;
+    font-size: 15px;
+}
+
+.login-btn input[type="submit"]:hover {
+    background-color: #eae7e7;
+    border-color: #ffb52e;
+}
+
+.signup-box {
+    color: white;
+    padding: 6px;
+    width: 110px;
+    height: 32px;
+    margin-left: 1075px;
+    margin-right: 12px;
+    margin-top: 10px;
+    position: absolute;
+}
+
+.checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    padding: 12px;
+    accent-color: #ffb700;
+}
+
+.text-info {
+    margin-left: 60px;
+}
+
+.cards {
+    border: none;
+}
+
+.image-inv {
+    background-image:
+            linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+            url("../images/invitation-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 40px ;
+    height:400px;
+    width:80%;
+}
+
+.text-ad {
+    position: relative;
+    top: 100px;
+}
+
+.text-ad2 {
+    position: relative;
+    top: 130px;
+}
+
+.takeaways-text {
+    color: rgb(0 0 0 / 0.76);
+}
+
+.buttons-ad {
+    position: relative;
+    top:150px ;
+}
+
+.buttons-ad:hover {
+    background-color: rgb(255 255 255 / 0.16);
+    border-color: orange;
+    color: white;
+}
+
+.takeaway-icon {
+    background: rgb(128 128 128 / 0.1);
+    color: orange;
+    width: 66px;
+    font-size: 35px;
+    height: 66px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.takeaway-cards {
+    text-align: center;
+    transition-duration: 0.5s;
+}
+
+.border-box p  {
+    border-color: rgb(53 53 53 / 0.27);
+    color: rgb(0 0 0 / 0.78);
+}
+
+.border-box h3 {
+    padding-top: 40px;
+}
+
+.sub-login {
+    margin-top: -50px;
+}
+
+.sub-login input[type="submit"] {
+    color: black;
+    border: 1px solid rgb(0 0 0 / 0);
+    background-color: #fbb431;
+    width: 400px;
+    margin-top: 50px;
+    border-radius: 100px;
+    font-family: 'Geist', sans-serif;
+    font-size: 15px;
+}
+
+.sub-login input[type="submit"]:hover {
+    background-color: rgb(251 248 248 / 0);
+    border-color: #ffb52e;
+}
+
+.form-container-2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.footer {
+    background-color: #33414f;
+    border-top: 1px solid  #33414f;
+}
+
+.footer-links a {
+    color: orange;
+}
+
+.social-media {
+    width: 70px;
+    height: 100px;
+}
+
+/*
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+    background-color: rgb(0 0 0 / 0.63);
+}
+
+.header-texts {
+    padding-top: 60px;
+}
+
+#navbar {
+    border-radius: 0px;
+}
+ */
+
+@media (max-width: 768px) {
+
+    .register-box {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        position: relative;
+    }
+
+    .text-3 {
+        width: 100%;
+    }
+
+    .form-container {
+        width: 100%;
+        margin: 20px 0 0;
+    }
+
+    .form-container form {
+        width: 100%;
+    }
+
+    .form-container input:not([type="checkbox"]) {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .login-btn input[type="submit"] {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .sub-login {
+        margin-top: 8px;
+    }
+
+    .takeaway-cards:hover {
+        transform: none !important;
+    }
+
+    .image-xy {
+        width: 80%;
+    }
+
+    .image-yxz {
+        width: 80%;
+    }
+
+    .text-bp {
+        width: 100%;
+    }
+
+    .img-res {
+        width: 80%;
+    }
+
+    .txt-res {
+        width: 100%;
+    }
+
+    .ft-txt {
+        height: 50%;
+        width: 100%;
+    }
+    /*
+    .image-header {
+        width: 100px;
+    }
+    */
+}
+
+@media (max-width: 769px) {
+    .image-xy {
+        width: 80%;
+    }
+
+    .image-yxz {
+        width: 80%;
+    }
+
+    .text-bp {
+        width: 100%;
+    }
+
+    .img-res {
+        width: 80%;
+    }
+
+    .txt-res {
+        width: 100%;
+    }
+
+    .ft-txt {
+        height: 50%;
+    }
+
+}
+
