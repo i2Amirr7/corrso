@@ -16,12 +16,12 @@ btn.addEventListener("click", function(){
     if (html.getAttribute('data-bs-theme') === 'light') {
         html.setAttribute('data-bs-theme', 'dark');
         btn.textContent = 'Light';
-        btn.style.backgroundColor = 'white'; // پس‌زمینه دکمه سفید
+        btn.style.backgroundColor = 'white';
         btn.style.color = 'black';
     } else {
         html.setAttribute('data-bs-theme', 'light');
         btn.textContent = 'Dark';
-        btn.style.backgroundColor = 'black'; // پس‌زمینه دکمه سیاه
+        btn.style.backgroundColor = 'black';
         btn.style.color = 'white';
     }
 });
